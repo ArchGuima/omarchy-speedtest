@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "archguima.speedtest",
+  "name": "Speed Test",
+  "version": "1.1.0",
+  "author": "ArchGuima",
+  "license": "MIT",
+  "description": "Minimalist internet connection measurement widget with dual download/upload gauges and history",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Speed Test",
+    "description": "Measure ping, jitter, download and upload speed from the bar",
+    "category": "Network",
+    "aliases": [
+      "speedtest",
+      "speed",
+      "network-speed",
+      "bandwidth"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
