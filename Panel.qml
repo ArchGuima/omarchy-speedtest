@@ -649,7 +649,7 @@ Panel {
             anchors.verticalCenter: parent.verticalCenter
             focusable: true
             iconText: root.iconGear
-            outlined: root.showHistory
+            bordered: root.showHistory
             tooltipText: root.showHistory ? strings.t("history.back") : strings.t("history.open")
             foreground: root.foreground
             fontFamily: root.fontFamily
