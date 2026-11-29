@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "archguima.speedtest",
   "name": "Speed Test",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "ArchGuima",
   "license": "MIT",
   "description": "Minimalist internet connection measurement widget with dual download/upload gauges and history",
